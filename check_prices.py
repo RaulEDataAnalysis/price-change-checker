@@ -2,7 +2,7 @@
 
 Usage:
     python check_prices.py data/old_prices.csv data/new_prices.csv
-    python check_prices.py old.csv new.csv --out report.xlsx --change-limit 0.10
+    python check_prices.py old.csv new.csv --out report.xlsx --change-limit 0.15
 """
 import argparse
 from pathlib import Path
@@ -14,7 +14,7 @@ from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 
 REQUIRED = ["item_number", "item_description", "pack", "bottle_volume_ml", "cost", "retail"]
-CHANGE_LIMIT = 0.15     # flag a retail move of more than 15%
+CHANGE_LIMIT = 0.10     # flag a retail move of more than 10%
 LARGE_CHANGE = 0.50     # a move of more than 50% is High severity
 MARKUP_TOLERANCE = 0.02  # flag markup more than 2% away from the list's median
 
@@ -128,8 +128,7 @@ def write_table(ws, columns, frame):
                 cell.number_format = fmt
             if col == "severity" and value in FILLS:
                 cell.fill = PatternFill("solid", fgColor=FILLS[value])
-            if col == "reasons":
-                cell.alignment = Alignment(wrap_text=True, vertical="top")
+            cell.alignment = Alignment(wrap_text=col == "reasons", vertical="center")
     ws.freeze_panes = "C2"
     ws.auto_filter.ref = f"A1:{get_column_letter(len(columns))}{max(len(frame) + 1, 2)}"
     ws.page_setup.orientation = "landscape"

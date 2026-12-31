@@ -43,7 +43,7 @@ def test_each_rule(changes, reason, severity):
 
 
 def test_change_exactly_at_limit_is_not_flagged():
-    assert flags(prices((0, "cost", 11.5), (0, "retail", 17.25)))[2] == 0
+    assert flags(prices((0, "cost", 11.0), (0, "retail", 16.5)))[2] == 0
 
 
 def test_duplicates_flag_both_rows_without_multiplying():
