@@ -1,0 +1,10 @@
+error,planted,caught
+Retail decimal slip (x10 or /10),6,6
+Two retail digits swapped,8,6
+"Cost up 5-12%, retail left alone",7,7
+Retail below cost,5,5
+Retail blank or zero,5,5
+Cost blank or zero,4,4
+"Duplicate row, different price",5,5
+Case price keyed as unit price,4,4
+Cost and retail both 8-14% too high,6,0

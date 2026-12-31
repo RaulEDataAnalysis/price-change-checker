@@ -1,0 +1,51 @@
+item_number,error
+25028,Retail decimal slip (x10 or /10)
+4936,Retail decimal slip (x10 or /10)
+80485,Retail decimal slip (x10 or /10)
+82786,Retail decimal slip (x10 or /10)
+979966,Retail decimal slip (x10 or /10)
+22207,Retail decimal slip (x10 or /10)
+37125,Two retail digits swapped
+89387,Two retail digits swapped
+918385,Two retail digits swapped
+87279,Two retail digits swapped
+67527,Two retail digits swapped
+88116,Two retail digits swapped
+86834,Two retail digits swapped
+78379,Two retail digits swapped
+88768,"Cost up 5-12%, retail left alone"
+72928,"Cost up 5-12%, retail left alone"
+38089,"Cost up 5-12%, retail left alone"
+102119,"Cost up 5-12%, retail left alone"
+90157,"Cost up 5-12%, retail left alone"
+19239,"Cost up 5-12%, retail left alone"
+23056,"Cost up 5-12%, retail left alone"
+43336,Retail below cost
+21986,Retail below cost
+74142,Retail below cost
+10785,Retail below cost
+78351,Retail below cost
+48254,Retail blank or zero
+36304,Retail blank or zero
+65126,Retail blank or zero
+39492,Retail blank or zero
+57122,Retail blank or zero
+58801,Cost blank or zero
+62918,Cost blank or zero
+82846,Cost blank or zero
+964906,Cost blank or zero
+19063,"Duplicate row, different price"
+55066,"Duplicate row, different price"
+21181,"Duplicate row, different price"
+87288,"Duplicate row, different price"
+86139,"Duplicate row, different price"
+43747,Case price keyed as unit price
+43338,Case price keyed as unit price
+75897,Case price keyed as unit price
+26966,Case price keyed as unit price
+88303,Cost and retail both 8-14% too high
+46504,Cost and retail both 8-14% too high
+12860,Cost and retail both 8-14% too high
+62038,Cost and retail both 8-14% too high
+59161,Cost and retail both 8-14% too high
+76193,Cost and retail both 8-14% too high
